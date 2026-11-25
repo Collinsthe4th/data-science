@@ -1,0 +1,27 @@
+[submodule "projects/walmart-sales-forecast"]
+	path = projects/walmart-sales-forecast
+	url = https://github.com/Collinsthe4th/walmart-sales-forecast.git
+[submodule "projects/telco-customer-churn"]
+	path = projects/telco-customer-churn
+	url = https://github.com/Collinsthe4th/telco-customer-churn.git
+[submodule "projects/cancer-patient-prediction"]
+	path = projects/cancer-patient-prediction
+	url = https://github.com/Collinsthe4th/cancer-patient-prediction.git
+[submodule "projects/ab-testing-web-feature"]
+	path = projects/ab-testing-web-feature
+	url = https://github.com/Collinsthe4th/ab-testing-web-feature.git
+[submodule "projects/product-launch-marketing-analysis"]
+	path = projects/product-launch-marketing-analysis
+	url = https://github.com/Collinsthe4th/product-launch-marketing-analysis.git
+[submodule "projects/anime-recommendation-system"]
+	path = projects/anime-recommendation-system
+	url = https://github.com/Collinsthe4th/anime-recommendation-system.git
+[submodule "projects/netflix-recommender"]
+	path = projects/netflix-recommender
+	url = https://github.com/Collinsthe4th/netflix-recommender.git
+[submodule "projects/boston-housing-prediction"]
+	path = projects/boston-housing-prediction
+	url = https://github.com/Collinsthe4th/boston-housing-prediction.git
+[submodule "projects/animrec-django"]
+	path = projects/animrec-django
+	url = https://github.com/Collinsthe4th/animrec-django.git
